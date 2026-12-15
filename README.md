@@ -9,6 +9,7 @@ LLM 응용 수업 주차별 코랩 실습 노트북 모음
 | 7주차 | 펑션 콜링으로 만드는 AI 투자자 | [week07/7W7_function_calling_stock.ipynb](week07/7W7_function_calling_stock.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MinkyeongKim-Kelly/LLM1/blob/main/week07/7W7_function_calling_stock.ipynb) |
 | 9주차 | 랭체인으로 기억하고 도구 쓰는 챗봇 | [week09/9W8_langchain.ipynb](week09/9W8_langchain.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MinkyeongKim-Kelly/LLM1/blob/main/week09/9W8_langchain.ipynb) |
 | 10주차 | 내 문서로 답하는 RAG 챗봇 | [week10/10W9_rag.ipynb](week10/10W9_rag.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MinkyeongKim-Kelly/LLM1/blob/main/week10/10W9_rag.ipynb) |
+| 11주차 | 인터넷 검색을 활용해 답변하는 챗봇 | [week11/11W10_web_search_agent.ipynb](week11/11W10_web_search_agent.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MinkyeongKim-Kelly/LLM1/blob/main/week11/11W10_web_search_agent.ipynb) |
 
 ## 시작 전 준비: API 키 등록
 
@@ -24,6 +25,7 @@ from google.colab import userdata
 userdata.get("OPENAI_API_KEY")   # 노트북 안에서 키를 읽는 방법
 ```
 
+- 11주차 타빌리 검색은 같은 방법으로 `TAVILY_API_KEY`도 등록
 - 키를 코드·노트북·깃허브에 붙여 넣지 않음
 - 노트북을 내 드라이브에 저장하려면 `파일 → Drive에 사본 저장`
 
